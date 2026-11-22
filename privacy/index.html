@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Privacy policy (draft)</title>
+<meta name="description" content="HeadingTo's draft privacy policy — not yet final, not legal advice.">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<main class="app">
+  <header class="top"><a class="brand" href="../">HeadingTo</a></header>
+
+  <section class="card" style="border:2px solid var(--no)">
+    <p class="muted" style="color:var(--no);font-weight:700;margin:0 0 6px">DRAFT &mdash; not legal advice. Must be reviewed by a lawyer before publishing.</p>
+    <p class="muted" style="margin:0">This is a working draft of HeadingTo's privacy policy, published for review. It is not yet in effect and may change before HeadingTo launches.</p>
+  </section>
+
+  <section class="card">
+    <h1>Privacy policy (draft)</h1>
+    <p class="muted">Last updated: [DATE] &middot; Policy version: [VERSION]</p>
+
+    <p>This draft is written to address the Australian Privacy Principles (APPs) under the <em>Privacy Act 1988</em> (Cth), with GDPR-level rights (access, correction, deletion, portability, objection to processing based on consent) offered to every user regardless of where they live. Legal documents are scoped to Australia for this launch and are to be revisited before HeadingTo is promoted overseas.</p>
+
+    <h2>1. Who we are</h2>
+    <p>HeadingTo is operated by [ENTITY NAME] ([ABN/ACN, if applicable]), of [ADDRESS]. For anything about this policy or your data, contact us at [CONTACT EMAIL].</p>
+
+    <h2>2. What we collect, and why</h2>
+    <p>We collect only what HeadingTo needs to work, plus what you choose to give us. Everything below reflects what's actually built, not aspirational features.</p>
+    <ul class="dates">
+      <li><strong>Email address</strong>, and a Google or Apple account identifier if you sign in that way &mdash; to create and secure your account, with no password to manage. Required.</li>
+      <li><strong>Display name and avatar</strong> &mdash; shown to your connections so they know who's posting. Name is required.</li>
+      <li><strong>Date of birth</strong> &mdash; to confirm you're 16 or older before you can use HeadingTo. Required at sign-up; if you're under 16, your date of birth is not stored &mdash; see section 10.</li>
+      <li><strong>Phone number</strong> &mdash; optional, verified once by SMS, so friends can find you by number. Optional.</li>
+      <li><strong>Plans you create</strong>: place, date, time, note, repeat rule, and who you've chosen to share it with. Required to use the feature.</li>
+      <li><strong>A venue's Google Place ID, name, address and coordinates</strong>, if you pick one from a suggestion &mdash; free text always works instead. Optional.</li>
+      <li><strong>RSVPs</strong> (Going / Maybe / Can't go) &mdash; so the people who can see a plan know who's coming. Required to use the feature.</li>
+      <li><strong>Connections, groups, stars, blocks, reports</strong> &mdash; to run HeadingTo's social graph and its safety tools. Required to use the feature.</li>
+      <li><strong>Your device's push notification token</strong> &mdash; to send you reminders and activity alerts. Optional &mdash; notifications can be turned off.</li>
+      <li><strong>Consent choices</strong> (analytics, contacts) &mdash; to record what you've agreed to, and when.</li>
+      <li><strong>Device contacts</strong> (emails/phone numbers), only when you choose to use &ldquo;find friends from contacts&rdquo; &mdash; to match you with people you already know who use HeadingTo. Optional, and never stored &mdash; see section 3.</li>
+    </ul>
+    <p>We don't collect your precise device location, financial information, or any health data, and we don't run ads or collect data for ads.</p>
+
+    <h2>3. Contacts matching</h2>
+    <p>If you choose to find friends from your contacts, HeadingTo asks for permission first and explains what will happen before it does anything. Your contacts' emails and phone numbers are sent, over an encrypted connection, to a server-side function that checks them against existing HeadingTo accounts and immediately discards them &mdash; nothing about your contacts, including people who aren't HeadingTo users, is ever written to a database or logged. Only the matches (people already on HeadingTo) are returned to you, so you can choose whether to connect.</p>
+
+    <h2>4. How plans are shared, and who can see what</h2>
+    <p>Every plan has an owner and an audience. When you create a plan, you choose whether it goes to all of your connections, or to specific groups and people you pick. Groups you make are private to you &mdash; nobody else sees your group names or who's in them.</p>
+    <p>Visibility is checked live, in the database, every time someone opens the app &mdash; not just when a plan is created. That means:</p>
+    <ul class="dates">
+      <li>If you add someone to a group after sharing a plan with that group, they can see it from that point on.</li>
+      <li>If you remove a connection or block someone, they lose access immediately, in both directions.</li>
+      <li>Nobody outside the audience you chose &mdash; including people you're not connected to &mdash; can see a plan, who's going, or any RSVP, no matter how they try to access it.</li>
+    </ul>
+    <p>RSVPs (Going/Maybe/Can't go) are visible to everyone who can see the plan itself.</p>
+
+    <h2>5. Share links</h2>
+    <p>If you want to tell someone who isn't on HeadingTo about a plan, you can turn on a secret share link for that plan. This is always opt-in &mdash; nothing is shared this way unless you create the link yourself &mdash; and you can revoke it at any time, which switches it off immediately.</p>
+    <p>The share page shows only the plan's own details (place, date, time, note, and upcoming dates if it repeats) &mdash; never who's attending, who the audience is, or anything about your connections. The share page itself sets no cookies. We store only a one-way cryptographic hash of the link's token, not the token itself, so even we can't reconstruct a working link from our database.</p>
+
+    <h2>6. Consent</h2>
+    <p>Some things only happen if you say yes, separately and without a pre-ticked box:</p>
+    <ul class="dates">
+      <li><strong>Analytics</strong> (PostHog) and <strong>crash reporting</strong> (Sentry) &mdash; off until you opt in. You can withdraw this at any time in Settings, which switches the feature off going forward.</li>
+      <li><strong>Contacts matching</strong> &mdash; off until you choose to use it each time; see section 3.</li>
+    </ul>
+    <p>Every consent choice is logged with the date and the policy version in force at the time, so there's a record of what you agreed to.</p>
+
+    <h2>7. Service providers and overseas disclosure</h2>
+    <p>We use a small number of service providers to run HeadingTo. We don't sell your data, and we don't give it to anyone for advertising. The providers we use, and where each one is located, are:</p>
+    <ul class="dates">
+      <li><strong>Supabase</strong> &mdash; our database, authentication and server-side functions. Sydney, Australia.</li>
+      <li><strong>Google</strong> &mdash; sign-in, and venue search/details. Overseas (global infrastructure).</li>
+      <li><strong>Expo</strong> &mdash; building and updating the app. Overseas.</li>
+      <li><strong>Resend</strong> &mdash; sending sign-in emails. Overseas.</li>
+      <li><strong>Twilio</strong> &mdash; verifying phone numbers by SMS (not yet switched on). Overseas.</li>
+      <li><strong>PostHog</strong> &mdash; product analytics, only if you opt in. European Union.</li>
+      <li><strong>Sentry</strong> &mdash; crash reporting, only if you opt in. Overseas.</li>
+      <li><strong>GitHub Pages</strong> &mdash; hosts this public share page (temporary, while we're on a free subdomain). Overseas.</li>
+    </ul>
+    <p>Because several of these providers are located outside Australia, your information may be disclosed overseas. We take steps to only use providers with appropriate data protection commitments, and we're putting signed data processing agreements in place with each one. If you're in the European Union, this also means some of your data (if you opt into analytics) is processed within the EU.</p>
+
+    <h2>8. How long we keep your data (proposed &mdash; to confirm)</h2>
+    <p>These periods are proposed, not finalised:</p>
+    <ul class="dates">
+      <li>Active account data is kept for as long as your account exists.</li>
+      <li>Plans and RSVPs are proposed to be kept for at least 13 months after the event, so that HeadingTo Wrapped (a yearly look back at where you went) can work.</li>
+      <li>Analytics events are proposed to expire after 24 months.</li>
+      <li>Technical logs are proposed to expire after 90 days.</li>
+      <li>If you delete your account, it's hidden from everyone immediately, and permanently deleted within 30 days &mdash; see section 9.</li>
+    </ul>
+
+    <h2>9. Your rights</h2>
+    <p>Wherever you are, HeadingTo gives you the same set of rights:</p>
+    <ul class="dates">
+      <li><strong>Access and export your data.</strong> Settings &rarr; &ldquo;Download my data&rdquo; gives you a JSON file containing everything we hold about you &mdash; your profile, plans, RSVPs, connections, consents, and more.</li>
+      <li><strong>Correct your data.</strong> You can update your name, avatar, phone number and reminder preferences yourself in the app at any time.</li>
+      <li><strong>Delete your account.</strong> Settings &rarr; &ldquo;Delete account&rdquo; hides your account and everything you own immediately, and permanently deletes it within 30 days. You can cancel this and restore your account any time within that 30-day window by signing back in. After 30 days, deletion is permanent and can't be undone. Your profile, plans and other people's RSVPs on those plans are deleted; your own RSVPs on other people's plans are deleted; your connections, invites, groups, stars and blocks are deleted; reports are kept but anonymised; your consent history is kept but anonymised; push tokens and notifications are deleted; and a deletion request is sent to our analytics and crash-reporting providers, if you'd opted into them.</li>
+      <li><strong>Withdraw consent.</strong> Turn off analytics or contacts matching at any time in Settings.</li>
+      <li><strong>Complain.</strong> Contact us at [CONTACT EMAIL] first. If you're in Australia and remain unsatisfied, you can complain to the Office of the Australian Information Commissioner (OAIC) at oaic.gov.au. If you're elsewhere, you may have a right to complain to your local data protection authority.</li>
+    </ul>
+
+    <h2>10. Children</h2>
+    <p>HeadingTo is for people 16 and over. We check your date of birth when you sign up, and if you're under 16, you're blocked from using the app and your date of birth is never stored &mdash; only a flag that you were blocked, so you can't simply retry with a different date.</p>
+    <p class="muted">Open legal question: whether Australia's social media minimum age obligations apply to HeadingTo, and if so, what additional age-assurance steps are required. This is a formal gate before public launch and is not yet resolved.</p>
+
+    <h2>11. Security</h2>
+    <p>We take reasonable technical and organisational steps to protect your information, including encrypting every connection to HeadingTo in transit, enforcing access to your data with row-level security rules checked on every request, keeping API keys and other secrets server-side only, rate-limiting sign-in codes, invite codes and share links, and storing only a one-way hash of each share link's token. No system is completely secure, and we can't guarantee absolute security of information you provide.</p>
+
+    <h2>12. Changes to this policy</h2>
+    <p>We may update this policy as HeadingTo changes. Each version is dated and numbered, and material changes will be highlighted in the app. If a change affects what you've consented to, we'll ask again.</p>
+
+    <h2>13. Contact us</h2>
+    <p>Questions, requests, or complaints about this policy or your data: [CONTACT EMAIL].</p>
+
+    <p class="muted">This policy currently covers Australia only. HeadingTo's build plan notes a further legal review &mdash; including matters such as an EU representative and EU-reviewed policies &mdash; before any promotion of the app outside Australia.</p>
+  </section>
+
+  <footer class="foot">
+    <p>HeadingTo &middot; <a href="../">Back to HeadingTo</a></p>
+  </footer>
+</main>
+</body>
+</html>
